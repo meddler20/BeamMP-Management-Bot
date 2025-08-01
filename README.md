@@ -41,7 +41,7 @@ Before you can run the script, you need to register a "Bot" with Discord.
 
 1.  **Install Python:** If you don't have it, install the latest version of Python from https://www.python.org/. **Important:** During installation, make sure to check the box that says **"Add Python to PATH"**.
 2.  **Create a Folder:** Create a new folder for your bot (e.g., `C:\BeamMPBot`).
-3.  **Download Files:** Place all the files from this release package (`bot.py`, `config.toml`, `requirements.txt`, `run.bat`, `setup.sh`) into this new folder.
+3.  **Download Files:** Place all the files from this release package (`bot.py`, `config.toml`, `requirements.txt`, `run.bat`, `setup.sh`, `basegame_leveldata`) into this new folder.
 4.  **Edit the Configuration:**
     * Open `config.toml` with a text editor (like Notepad).
     * Fill in all the required information:
