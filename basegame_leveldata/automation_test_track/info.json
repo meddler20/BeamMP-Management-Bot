@@ -1,0 +1,52 @@
+{
+  "title":"Automation Test Track",
+  "description":"Automation Test Track",
+  "country":"levels.common.country.newzealand",
+  "biome":"levels.automation_test_track.info.biome",
+  "roads":"levels.automation_test_track.info.roads",
+  "features":"levels.automation_test_track.info.features",
+  "suitablefor":"levels.automation_test_track.info.suitablefor",
+  "authors":"BeamNG & Camshaft Software",
+  "defaultSpawnPointName":"spawns_startingline",
+
+  "size":[
+    2048,
+    2048
+  ],
+  "previews":[
+    "automation_test_track_preview1.jpg",
+    "automation_test_track_preview2.jpg",
+    "automation_test_track_preview3.jpg"
+  ],
+  "spawnPoints":[
+    {
+      "translationId":"Starting Line",
+      "description":"levels.automation_test_track.spawnpoints.startingline.description",
+      "objectname":"spawns_startingline",
+      "preview":"spawns_startingline.jpg"
+    },
+    {
+      "translationId":"Handling Circuit",
+      "description":"levels.automation_test_track.spawnpoints.handling.description",
+      "objectname":"spawns_handling",
+      "preview":"spawns_handling.jpg"
+    },
+    {
+      "translationId":"Rally Track",
+      "description":"levels.automation_test_track.spawnpoints.rallytrack.description",
+      "objectname":"spawns_rallytrack",
+      "preview":"spawns_rallytrack.jpg"
+    },
+    {
+      "translationId":"Highway",
+      "description":"levels.automation_test_track.spawnpoints.highway.description",
+      "objectname":"spawns_highway",
+      "preview":"spawns_highway.jpg"
+    }
+  ],
+
+  "roadRules":
+  {
+    "rightHandDrive": true
+  }
+}

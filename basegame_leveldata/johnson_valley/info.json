@@ -1,0 +1,73 @@
+{
+  "title": "levels.johnson_valley.info.title",
+  "description": "levels.johnson_valley.info.description",
+  "previews":[
+    "johnson_valley_04_preview.jpg",
+    "johnson_valley_02_preview.jpg",
+    "johnson_valley_01_preview.jpg",
+    "johnson_valley_05_preview.jpg",
+    "johnson_valley_03_preview.jpg"
+  ],
+  "size": [3072, 3072],
+  "biome": "levels.johnson_valley.info.biome",
+  "roads": "levels.johnson_valley.info.roads",
+  "suitablefor": "levels.johnson_valley.info.suitablefor",
+  "features": "levels.johnson_valley.info.features",
+  "authors": "BeamNG",
+  "defaultSpawnPointName":"spawn_gas_station",
+  "spawnPoints":[
+    {
+      "translationId":"levels.johnson_valley.spawnpoints.spawn_gas_station",
+      "objectname":"spawn_gas_station",
+      "preview":"spawn_gas_station_preview.jpg"
+    },
+    {
+      "translationId":"levels.johnson_valley.spawnpoints.spawn_remote_pits",
+      "objectname":"spawn_remote_pits",
+      "preview":"spawn_remote_pits_preview.jpg"
+    },
+    {
+      "translationId":"levels.johnson_valley.spawnpoints.spawn_settlement",
+      "objectname":"spawn_settlement",
+      "preview":"spawn_settlement_preview.jpg"
+    },
+    {
+      "translationId":"levels.johnson_valley.spawnpoints.spawn_highway_north",
+      "objectname":"spawn_highway_north",
+      "preview":"spawn_highway_north_preview.jpg"
+    },
+    {
+      "translationId":"levels.johnson_valley.spawnpoints.spawn_highway_south",
+      "objectname":"spawn_highway_south",
+      "preview":"spawn_highway_south_preview.jpg"
+    },
+    {
+      "translationId":"levels.johnson_valley.spawnpoints.spawn_event_city",
+      "objectname":"spawn_event_city",
+      "preview":"spawn_event_city_preview.jpg"
+    },
+  ],
+  "minimap": [
+    {
+      "file":"minimap/minimap_terrain.png",
+      "size":[3072,3072],
+      "offset":[-1536,1536],
+    }, {
+      "file":"minimap/minimap_north.png",
+      "size":[6142,6142],
+      "offset":[-1536,7680],
+    }, {
+      "file":"minimap/minimap_south.png",
+      "size":[6142,6142],
+      "offset":[-1536,-1536],
+    }, {
+      "file":"minimap/minimap_east.png",
+      "size":[3072,3072],
+      "offset":[1536,1536],
+    }, {
+      "file":"minimap/minimap_west.png",
+      "size":[6142,6142],
+      "offset":[-7680,3584],
+    }
+  ]
+}

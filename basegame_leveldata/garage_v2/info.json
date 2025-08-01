@@ -1,0 +1,18 @@
+{
+    "title": "Garage",
+    "description": "Garage",
+    "previews": ["garage_preview.jpg"],
+    "size": [2048, 2048],
+    "biome": "Garage",
+    "roads": "Garage",
+    "suitablefor": "Garage",
+    "features": "Garage",
+    "isAuxiliary": true,
+    "authors": "BeamNG",
+    "defaultSpawnPointName":"spawn_default",
+    "spawnPoints":[
+      {
+        "objectname":"spawn_default"
+      }
+    ]
+}

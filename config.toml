@@ -1,0 +1,46 @@
+# -----------------------------------------
+# BeamMP Discord Bot Configuration
+# -----------------------------------------
+# Rename this file to "config.toml" before running the bot.
+
+[Bot]
+# Your secret Discord bot token. Get this from the Discord Developer Portal.
+Discord_Token = "PASTE_YOUR_DISCORD_BOT_TOKEN_HERE"
+
+# The exact, case-sensitive name of the role in your Discord server that is allowed to use bot commands.
+Admin_Role_Name = "BeamMP Admin"
+
+[Server]
+# The full, absolute path to your BeamMP-Server folder.
+# IMPORTANT: Use forward slashes (/) even on Windows.
+# Example Windows: "C:/Users/YourUser/Desktop/BeamMP-Server"
+# Example Linux: "/home/user/beammp"
+BeamMP_Server_Directory = "PASTE_THE_FULL_PATH_TO_YOUR_SERVER_FOLDER_HERE"
+
+# The name of the server's executable file.
+BeamMP_Server_Executable = "BeamMP-Server.exe"
+
+# The public IP address or domain name for your server.
+Server_Address = "gonetoguam.ddns.net"
+
+[Mods]
+# A list of default, non-mod maps that are available.
+Default_Maps = [
+    "west_coast_usa",
+    "east_coast_usa",
+    "gridmap_v2",
+    "italy",
+    "automation_test_track",
+    "johnson_valley",
+    "hirochi_raceway",
+    "jungle_rock_island",
+    "industrial",
+    "small_island",
+    "smallgrid",
+    "utah",
+    "driver_training",
+    "derby",
+]
+
+# A list of trusted domains for the !addmod_url command.
+Allowed_Upload_Domains = ["catbox.moe", "discordapp.com"]
